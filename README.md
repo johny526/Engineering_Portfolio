@@ -20,7 +20,7 @@ Modelling and simulation of water tank level control using P, PI and PID control
 
 Dynamic system modelling and control using Python.
 
-[View Project on GitHub](ADD_MASS_SPRING_DAMPER_REPOSITORY_LINK)
+[View Project on GitHub](https://github.com/johny526/Mass-Spring-Damper-Control-Using-Python)
 
 ### 1.4 Classical Compensator Design and Analysis
 
