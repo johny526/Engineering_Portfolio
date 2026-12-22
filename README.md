@@ -14,7 +14,7 @@ Performance comparison of Proportional (P), Proportional-Integral (PI), and Prop
 
 Modelling and simulation of water tank level control using P, PI and PID controllers, including disturbance rejection and actuator saturation.
 
-[View Project on GitHub](ADD_WATER_TANK_REPOSITORY_LINK)
+[View Project on GitHub](https://github.com/johny526/Water_Tank_Level_Control)
 
 ### 1.3 Mass-Spring-Damper System
 
@@ -26,7 +26,7 @@ Dynamic system modelling and control using Python.
 
 Design and analysis of classical control compensators using Python.
 
-[View Project on GitHub](ADD_COMPENSATOR_REPOSITORY_LINK)
+[View Project on GitHub](https://github.com/johny526/Classical-Compensator-Design-Using-Python)
 
 ## 2. SciPy Signal Processing Projects
 
