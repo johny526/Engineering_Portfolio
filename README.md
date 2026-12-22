@@ -1,2 +1,62 @@
-# Engineering_Portfolio
-Engineering Projects in Python Control Systems and SciPy Signal Processing
+# Engineering Portfolio
+
+Engineering projects in Python Control Systems and SciPy Signal Processing.
+
+## 1. Python Control Systems Projects
+
+### 1.1 DC Motor Speed Control Using Python
+
+Performance comparison of Proportional (P), Proportional-Integral (PI), and Proportional-Integral-Derivative (PID) controllers.
+
+[View Project on GitHub](https://github.com/johny526/DC_Motor_Speed_Control)
+
+### 1.2 Water Tank Level Control
+
+Modelling and simulation of water tank level control using P, PI and PID controllers, including disturbance rejection and actuator saturation.
+
+[View Project on GitHub](ADD_WATER_TANK_REPOSITORY_LINK)
+
+### 1.3 Mass-Spring-Damper System
+
+Dynamic system modelling and control using Python.
+
+[View Project on GitHub](ADD_MASS_SPRING_DAMPER_REPOSITORY_LINK)
+
+### 1.4 Classical Compensator Design and Analysis
+
+Design and analysis of classical control compensators using Python.
+
+[View Project on GitHub](ADD_COMPENSATOR_REPOSITORY_LINK)
+
+## 2. SciPy Signal Processing Projects
+
+### 2.1 Sampling and Reconstruction of Continuous-Time Signals
+
+[View Project on GitHub](ADD_REPOSITORY_LINK)
+
+### 2.2 LTI System Analysis Using Convolution and Frequency Response
+
+[View Project on GitHub](ADD_REPOSITORY_LINK)
+
+### 2.3 FIR vs IIR Digital Filter Design
+
+[View Project on GitHub](ADD_REPOSITORY_LINK)
+
+### 2.4 Audio Noise Reduction Using SciPy
+
+[View Project on GitHub](ADD_REPOSITORY_LINK)
+
+## 3. Programming Languages and Libraries
+
+- Python
+- NumPy
+- SciPy
+- Matplotlib
+- Python Control Systems Library
+- Pandas
+
+## 4. Author
+
+Engineering Control Systems and Signal Processing Projects.
+
+Developed using Python and scientific computing libraries.
