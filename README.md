@@ -40,7 +40,7 @@ Design and analysis of classical control compensators using Python.
 
 ### 2.3 FIR vs IIR Digital Filter Design
 
-[View Project on GitHub](ADD_REPOSITORY_LINK)
+[View Project on GitHub](https://github.com/johny526/FIR-IIR-Digital-Filter-Design-Using-SciPy)
 
 ### 2.4 Audio Noise Reduction Using SciPy
 
