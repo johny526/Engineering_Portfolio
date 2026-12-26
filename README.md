@@ -32,7 +32,7 @@ Design and analysis of classical control compensators using Python.
 
 ### 2.1 Sampling and Reconstruction of Continuous-Time Signals
 
-[View Project on GitHub](- [Sampling and Reconstruction of Continuous-Time Signals Using SciPy](https://github.com/johny526/Sampling-and-Reconstruction-of-Continuous-Time-Signals-Using-SciPy))
+[Sampling and Reconstruction of Continuous-Time Signals Using SciPy](https://github.com/johny526/Sampling-and-Reconstruction-of-Continuous-Time-Signals-Using-SciPy))
 
 ### 2.2 LTI System Analysis Using Convolution and Frequency Response
 
