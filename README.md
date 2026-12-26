@@ -44,7 +44,7 @@ Design and analysis of classical control compensators using Python.
 
 ### 2.4 Audio Noise Reduction Using SciPy
 
-[View Project on GitHub](ADD_REPOSITORY_LINK)
+[View Project on GitHub](https://github.com/johny526/Audio-Noise-Reduction-Using-SciPy)
 
 ## 3. Programming Languages and Libraries
 
